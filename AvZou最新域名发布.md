@@ -1,6 +1,6 @@
 *### AvZou最新地址：
 
-最新地址一：[www.superme5.com](https://www.superme5.com/)
+最新地址一：[www.avliuliu.com](http://www.avliuliu.com/)
 
 最新地址二：[www.superme6.com](https://www.superme6.com/)
 
